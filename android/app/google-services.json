@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "657594031832",
+    "project_id": "cognition-4ee8c",
+    "storage_bucket": "cognition-4ee8c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:657594031832:android:fed02177e5182ac22b01ad",
+        "android_client_info": {
+          "package_name": "com.example.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA2woGxvtTdX1c1tgnERxCHBVSiL5n_ePU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
